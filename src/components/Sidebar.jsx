@@ -9,11 +9,12 @@ export default function Sidebar({ onNavigate }) {
     }`
   
   return (
-    <nav className="h-full w-full glass border-r border-white/20 backdrop-blur-xl">
+    <nav className="h-full w-full bg-white/95 backdrop-blur-xl border-r border-gray-200/60 shadow-[2px_0_8px_0_rgba(0,0,0,0.04)]">
       <div className="p-6 h-full flex flex-col">
-        <div className="mb-8">
+        {/* Header section in sidebar */}
+        <div className="mb-8 pt-4">
           <div className="flex items-center gap-3 mb-2">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-600 to-indigo-600 flex items-center justify-center text-white font-bold shadow-lg">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-600 to-indigo-600 flex items-center justify-center text-white font-bold shadow-md">
               F
             </div>
             <div>

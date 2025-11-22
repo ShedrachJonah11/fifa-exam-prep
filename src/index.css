@@ -27,6 +27,12 @@
 
 * {
   @apply transition-colors duration-200;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
 }
 
 body {
@@ -38,6 +44,7 @@ body {
   max-width: 1400px;
   margin-left: auto;
   margin-right: auto;
+  box-sizing: border-box;
 }
 
 .card {

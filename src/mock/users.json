@@ -1,0 +1,11 @@
+[
+  {
+    "id": "u_seed",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "password123",
+    "country": "",
+    "phone": ""
+  }
+]
+

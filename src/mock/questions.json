@@ -1,0 +1,63 @@
+[
+  {
+    "id": "q1",
+    "subject": "Regulations",
+    "topic": "Transfers",
+    "year": 2023,
+    "text": "What is the minimum age for an international transfer according to FIFA Regulations?",
+    "options": ["14", "16", "18", "21"],
+    "answer": 2,
+    "explanation": "International transfers are only permitted for players over the age of 18, with limited exceptions."
+  },
+  {
+    "id": "q2",
+    "subject": "Regulations",
+    "topic": "Agents",
+    "year": 2022,
+    "text": "Under FIFA Regulations, which document is essential for a licensed agent to represent a player?",
+    "options": ["Letter of Intent", "Representation Agreement", "Club Consent", "Transfer Certificate"],
+    "answer": 1,
+    "explanation": "A written Representation Agreement is required between the agent and the player."
+  },
+  {
+    "id": "q3",
+    "subject": "Ethics",
+    "topic": "Conduct",
+    "year": 2021,
+    "text": "Which body adjudicates breaches of the FIFA Code of Ethics at first instance?",
+    "options": ["CAS", "FIFA Ethics Committee", "Disciplinary Committee", "Member Association"],
+    "answer": 1,
+    "explanation": "The FIFA Ethics Committee handles ethics matters at first instance."
+  },
+  {
+    "id": "q4",
+    "subject": "Disciplinary",
+    "topic": "Sanctions",
+    "year": 2023,
+    "text": "What is the standard of proof applied by the FIFA Disciplinary Committee?",
+    "options": ["Beyond reasonable doubt", "Comfortable satisfaction", "Balance of probabilities", "Clear and convincing"],
+    "answer": 1,
+    "explanation": "FIFA bodies often apply the 'comfortable satisfaction' standard."
+  },
+  {
+    "id": "q5",
+    "subject": "Procedural",
+    "topic": "Deadlines",
+    "year": 2020,
+    "text": "Within how many days must an appeal to CAS be filed after a FIFA decision?",
+    "options": ["10 days", "21 days", "30 days", "45 days"],
+    "answer": 1,
+    "explanation": "The time limit for filing an appeal to CAS is usually 21 days."
+  },
+  {
+    "id": "q6",
+    "subject": "Transfers",
+    "topic": "ITC",
+    "year": 2024,
+    "text": "What does ITC stand for in the context of transfers?",
+    "options": ["International Transfer Card", "International Transfer Certificate", "Inter-Club Transfer", "Internal Transfer Confirmation"],
+    "answer": 1,
+    "explanation": "ITC stands for International Transfer Certificate."
+  }
+]
+

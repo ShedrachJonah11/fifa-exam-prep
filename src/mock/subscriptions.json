@@ -1,0 +1,6 @@
+[
+  { "id": "monthly", "name": "Monthly", "price": 9, "cycle": "mo", "months": 1, "description": "Full access, billed monthly" },
+  { "id": "quarterly", "name": "Quarterly", "price": 24, "cycle": "qtr", "months": 3, "description": "Save 10% with quarterly billing" },
+  { "id": "yearly", "name": "Yearly", "price": 84, "cycle": "yr", "months": 12, "description": "Best value, 20% off" }
+]
+
